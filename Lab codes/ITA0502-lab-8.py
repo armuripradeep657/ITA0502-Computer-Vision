@@ -1,0 +1,10 @@
+import cv2
+img=cv2.imread(r"C:\Users\armur\OneDrive\Documents\ITA0502 Computer vision\lab8.png")
+rotated=cv2.rotate(img,cv2.ROTATE_180)
+cv2.imwrite("8_rotated.png",rotated)
+print("Original Dimensions:",img.shape)
+print("Rotated Dimensions:",rotated.shape)
+cv2.imshow("8_Original Image",img)
+cv2.imshow("8_Rotated Image",rotated)
+cv2.waitKey(0)
+cv2.destroyAllWindows()
